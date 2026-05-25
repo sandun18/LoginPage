@@ -8,7 +8,57 @@
 body {
   font-family: sans-serif;
   min-height: 100vh;
+  background: linear-gradient(135deg, #0a0e1a, #11192e);
+
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 24px;
+  box-shadow: 0 32px 80px rgba(0,0,0,0.6);
+  padding: 2.75rem 2.5rem;
   
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.brand {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.brand-name {
+  font-size: 1.85rem;
+  font-weight: 700;
+
+  background: linear-gradient(135deg, #f5c842, #e8833a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 0.35rem;
+  
+}
+
+.brand-tagline {
+  font-size: 0.875rem;
+  color: #8892a4;
+}
+    
+
+
+.page-wrapper {
+   min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 2rem 1rem;
 }
 
 .login-form {
@@ -80,3 +130,81 @@ body {
 .forgot-link:hover {
   color: #f5c842;
 }
+
+
+.btn-login {
+  width: 100%;
+  height: 52px;
+  margin-top: 0.4rem;
+
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #121318;
+
+  background: linear-gradient(135deg, #f5c842, #e8833a);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+
+  box-shadow: 0 4px 20px rgba(245, 200, 66, 0.3);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+
+}
+
+.btn-login::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+   background: linear-gradient(90deg,
+  transparent, rgba(255,255,255,0.25), transparent);
+  transform: translateX(-100%);
+  transition: transform 0.5s ease;
+}
+
+.btn-login:hover::before {
+  transform: translateX(100%); 
+}
+
+.btn-login:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(245, 200, 66, 0.5);
+  
+}
+
+.btn-login:active {
+  transform: translateY(0); 
+}
+
+.signup-prompt {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #8892a4;
+  margin-top: 1.5rem;
+}
+
+.signup-prompt {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #8892a4;
+  margin-top: 1.5rem;
+}
+
+
+.signup-link {
+  font-weight: 600;
+  background: linear-gradient(135deg, #f5c842, #e8833a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-left: 0.3rem;
+  
+
+}
+
+.signup-link:hover {
+  filter: brightness(1.3);
+}
+
+
